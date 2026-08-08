@@ -9,8 +9,27 @@
   </head>
   <body>
     <header>
-      <nav class="flex justify-evenly bg-red-100 w-full">
-        <a href="#">Home</a><a href="#">Galley</a>
+      <nav
+        class="fixed top-0 left-0 z-50 w-full flex justify-between items-center bg-transparent backdrop-blur-md text-white py-3 border-b border-white/10"
+      >
+        <div class="pl-[5rem]">
+          <a href="#" class="border-b border-white hover:scale-[1.1]">Home</a>
+          <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]">About</a>
+          <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
+            >KeyFacts</a
+          >
+          <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
+            >Gallery</a
+          >
+        </div>
+        <div class="pr-[5rem]">
+          <img
+            src="assets/image/logo/james-webb.png"
+            alt=""
+            width="50px"
+            height="50px"
+          />
+        </div>
       </nav>
     </header>
     <main>
@@ -35,63 +54,67 @@
           </h2>
         </div>
       </section>
-      <section
-        class="grid grid-cols-10 grid-rows-6 gap-2 text-white bg-black p-20 pt-50"
-      >
+      <section class="">
         <div
-          class="col-span-5 row-span-6 rounded-[10px] bg-white/5 border border-white/10 p-6 leading-relaxed"
+          class="grid grid-cols-10 grid-rows-6 gap-2 text-white bg-black p-20"
         >
-          Webb studies every phase in the history of our Universe, ranging from
-          the first luminous glows after the Big Bang, to the formation of solar
-          systems capable of supporting life on planets like Earth, to the
-          evolution of our own Solar System. Webb launched on Dec. 25th 2021. It
-          does not orbit around the Earth like the Hubble Space Telescope, it
-          orbits the Sun 1.5 million kilometers away.
-        </div>
-        <div class="col-span-1 row-span-6 col-start-6"></div>
-        <div
-          class="col-span-2 row-span-3 col-start-7 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
-        >
-          <span class="text-sm tracking-[0.18rem] text-gray-400">
-            Mission Type
-          </span>
-          <span class="text-lg font-semibold tracking-[0.1rem]">
-            Astrophysics
-          </span>
-        </div>
-        <div
-          class="col-span-2 row-span-3 col-start-9 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
-        >
-          <span class="text-sm tracking-[0.18rem] text-gray-400">
-            Arrival at L2
-          </span>
-          <span class="text-lg font-semibold tracking-[0.1rem]">
-            Jan 24, 2022
-          </span>
-        </div>
-        <div
-          class="col-span-2 row-span-3 col-start-7 row-start-4 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
-        >
-          <span class="text-sm tracking-[0.18rem] text-gray-400"> Launch </span>
-          <span class="text-lg font-semibold tracking-[0.1rem]">
-            Dec 25, 2021
-          </span>
-        </div>
-        <div
-          class="col-span-2 row-span-3 col-start-9 row-start-4 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
-        >
-          <span class="text-sm tracking-[0.18rem] text-gray-400">
-            Partners
-          </span>
-          <span class="text-lg font-semibold tracking-[0.1rem]">
-            NASA / ESA / CSA
-          </span>
+          <div
+            class="col-span-5 row-span-6 rounded-[10px] bg-white/5 border border-white/10 p-6 leading-relaxed"
+          >
+            Webb studies every phase in the history of our Universe, ranging
+            from the first luminous glows after the Big Bang, to the formation
+            of solar systems capable of supporting life on planets like Earth,
+            to the evolution of our own Solar System. Webb launched on Dec. 25th
+            2021. It does not orbit around the Earth like the Hubble Space
+            Telescope, it orbits the Sun 1.5 million kilometers away.
+          </div>
+          <div class="col-span-1 row-span-6 col-start-6"></div>
+          <div
+            class="col-span-2 row-span-3 col-start-7 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+          >
+            <span class="text-sm tracking-[0.18rem] text-gray-400">
+              Mission Type
+            </span>
+            <span class="text-lg font-semibold tracking-[0.1rem]">
+              Astrophysics
+            </span>
+          </div>
+          <div
+            class="col-span-2 row-span-3 col-start-9 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+          >
+            <span class="text-sm tracking-[0.18rem] text-gray-400">
+              Arrival at L2
+            </span>
+            <span class="text-lg font-semibold tracking-[0.1rem]">
+              Jan 24, 2022
+            </span>
+          </div>
+          <div
+            class="col-span-2 row-span-3 col-start-7 row-start-4 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+          >
+            <span class="text-sm tracking-[0.18rem] text-gray-400">
+              Launch
+            </span>
+            <span class="text-lg font-semibold tracking-[0.1rem]">
+              Dec 25, 2021
+            </span>
+          </div>
+          <div
+            class="col-span-2 row-span-3 col-start-9 row-start-4 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+          >
+            <span class="text-sm tracking-[0.18rem] text-gray-400">
+              Partners
+            </span>
+            <span class="text-lg font-semibold tracking-[0.1rem]">
+              NASA / ESA / CSA
+            </span>
+          </div>
         </div>
       </section>
       <section
-        class="h-80 bg-[url(/assets/image/picture/jeremy-perkins-uhjiu8FjnsQ-unsplash.jpg)] flex flex-col justify-center"
+        class="bg-[url(/assets/image/picture/jeremy-perkins-uhjiu8FjnsQ-unsplash.jpg)]"
       >
-        <div class="grid grid-cols-4 grid-rows-5 gap-4 text-white p-10">
+        <div class="grid grid-cols-4 grid-rows-5 gap-4 text-white p-20">
           <div class="text-gray-400 tracking-[0.8rem] border-b-2 w-[13rem]">
             KEY FACTS
           </div>
@@ -141,16 +164,60 @@
           </div>
         </div>
       </section>
-      <section class="h-[50rem] bg-black">
-        <div class="grid grid-cols-12 grid-rows-6 gap-3 text-white p-20">
-          <div class="col-span-4 text-gray-400 border-b-2 w-[3.5rem]">Gallery</div>
-          <div class="col-span-4 col-start-9 text-right"><a href="page/gallery.html" class="text-gray-400 border-b-2">More -></a></div>
-          <div class="col-span-4 row-span-4 row-start-3 border border-white"></div>
-          <div class="col-span-4 row-span-3 col-start-5 row-start-3 border border-white">4</div>
-          <div class="col-span-2 row-span-2 col-start-9 row-start-3 border border-white">5</div>
-          <div class="col-span-2 row-span-2 col-start-11 row-start-5 border border-white">7</div>
-          <div class="col-span-2 row-span-2 col-start-9 row-start-5 border border-white">8</div>
-          <div class="col-span-2 row-span-2 col-start-11 row-start-3 border border-white">9</div>
+      <section class="bg-black">
+        <div class="grid grid-cols-12 grid-rows-5 gap-3 text-white p-20">
+          <div
+            class="col-span-4 text-gray-400 border-b-2 w-[3.5rem] h-[1.5rem]"
+          >
+            Gallery
+          </div>
+          <div class="col-span-4 col-start-9 text-right h-[1.5rem]">
+            <a href="page/gallery.html" class="text-gray-400 border-b-2"
+              >More -></a
+            >
+          </div>
+          <div class="col-span-4 row-span-4 row-start-2 h-[30rem]">
+            <img
+              src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.png"
+              alt=""
+              class="w-full h-full object-cover rounded-[10px]"
+            />
+          </div>
+          <div class="col-span-4 row-span-3 col-start-5 row-start-2 h-[23rem]">
+            <img
+              src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.jpg"
+              alt=""
+              class="w-full h-full object-cover rounded-[10px]"
+            />
+          </div>
+          <div class="col-span-2 row-span-2 col-start-9 row-start-2 h-[17rem]">
+            <img
+              src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.png"
+              alt=""
+              class="w-full h-full object-cover rounded-[10px]"
+            />
+          </div>
+          <div class="col-span-2 row-span-2 col-start-11 row-start-4 h-[17rem]">
+            <img
+              src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.jpg"
+              alt=""
+              class="w-full h-full object-cover rounded-[10px]"
+            />
+          </div>
+          <div class="col-span-2 row-span-2 col-start-9 row-start-4 h-[17rem]">
+            <img
+              src="assets/image/picture/53515228026_284bc23683_z.jpg"
+              alt=""
+              class="w-full h-full object-cover rounded-[10px]"
+            />
+          </div>
+          <div class="col-span-2 row-span-2 col-start-11 row-start-2 h-[17rem]">
+            <img
+              src="assets/image/picture/54213487373_da73740475_c.jpg"
+              alt=""
+              class="w-full h-full object-cover rounded-[10px]"
+            />
+          </div>
         </div>
       </section>
     </main>
