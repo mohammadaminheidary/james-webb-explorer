@@ -1,10 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/style/index.css" />
+    <style>
+      @font-face {
+        font-family: "Space Grotesk";
+        src: url("/assets/fonts/Inter_Space_Grotesk/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf")
+          format("truetype");
+        font-weight: 900;
+      }
+
+      @font-face {
+        font-family: "Inter";
+        src: url("/assets/fonts/Inter_Space_Grotesk/Inter/Inter-VariableFont_opsz,wght.ttf")
+          format("truetype");
+        font-weight: 400;
+      }
+
+      h1,h3 {
+        font-family: "Space Grotesk", sans-serif;
+      }
+      h2, p{
+        font-family: "Inter";
+      }
+    </style>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      </style>
+          <script>
+            tailwind.config = {
+              theme: {
+                extend: {
+                  fontFamily: {
+                    title: ["Space Grotesk", "sans-serif"],
+                    body: ["Inter", "sans-serif"],
+                  },
+                },
+              },
+            };
+    </script>
     <title>james webb explorer</title>
   </head>
   <body>
@@ -14,11 +48,15 @@
       >
         <div class="pl-[5rem]">
           <a href="#" class="border-b border-white hover:scale-[1.1]">Home</a>
-          <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]">About</a>
+          <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
+            >About</a
+          >
           <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
             >KeyFacts</a
           >
-          <a href="#" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
+          <a
+            href="#gallery"
+            class="border-b border-white hover:scale-[1.1] ml-[5rem]"
             >Gallery</a
           >
         </div>
@@ -44,33 +82,33 @@
         <div
           class="absolute w-[60rem] h-[35rem] left-[10rem] bg-transparent backdrop-blur-[8px] border border-white/20 rounded-[20px] flex justify-center flex-col pl-[5rem]"
         >
-          <h1 class="text-white text-[3.5rem] font-bold">
+          <h1 class="text-white text-[3.5rem] leading-[1.7]">
             james<br />webb<br />space<br />Telescope
           </h1>
-          <h2 class="text-white">
+          <h2 class="text-white leading-[1.6] text-[1.1rem]">
             Webb is the premier observatory of the next decade, <br />
             serving thousands of astronomers worldwide. It studies <br />
             every phase in the history of our Universe.
           </h2>
         </div>
       </section>
-      <section class="">
+      <section>
         <div
-          class="grid grid-cols-10 grid-rows-6 gap-2 text-white bg-black p-20"
+          class="grid grid-cols-10 grid-rows-6 gap-2 text-white bg-black pl-20 pr-20 pt-50 pb-20"
         >
           <div
-            class="col-span-5 row-span-6 rounded-[10px] bg-white/5 border border-white/10 p-6 leading-relaxed"
+            class="col-span-5 row-span-6 rounded-[5px] bg-white/5 border border-white/10 p-6 leading-relaxed"
           >
-            Webb studies every phase in the history of our Universe, ranging
+          <p>Webb studies every phase in the history of our Universe, ranging
             from the first luminous glows after the Big Bang, to the formation
             of solar systems capable of supporting life on planets like Earth,
             to the evolution of our own Solar System. Webb launched on Dec. 25th
             2021. It does not orbit around the Earth like the Hubble Space
-            Telescope, it orbits the Sun 1.5 million kilometers away.
+            Telescope, it orbits the Sun 1.5 million kilometers away.</p>
           </div>
           <div class="col-span-1 row-span-6 col-start-6"></div>
           <div
-            class="col-span-2 row-span-3 col-start-7 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+            class="col-span-2 row-span-3 col-start-7 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400">
               Mission Type
@@ -80,7 +118,7 @@
             </span>
           </div>
           <div
-            class="col-span-2 row-span-3 col-start-9 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+            class="col-span-2 row-span-3 col-start-9 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400">
               Arrival at L2
@@ -90,7 +128,7 @@
             </span>
           </div>
           <div
-            class="col-span-2 row-span-3 col-start-7 row-start-4 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+            class="col-span-2 row-span-3 col-start-7 row-start-4 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400">
               Launch
@@ -100,7 +138,7 @@
             </span>
           </div>
           <div
-            class="col-span-2 row-span-3 col-start-9 row-start-4 rounded-[10px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
+            class="col-span-2 row-span-3 col-start-9 row-start-4 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400">
               Partners
@@ -108,6 +146,60 @@
             <span class="text-lg font-semibold tracking-[0.1rem]">
               NASA / ESA / CSA
             </span>
+          </div>
+        </div>
+      </section>
+      <section class="bg-black">
+        <div class="flex justify-center pt-20">
+          <span class="block w-[50rem] h-px bg-gray-400"></span>
+        </div>
+        <div class="grid grid-cols-2 grid-rows-2 gap-x-4 pl-20 pr-20 pb-50">
+          <div class="flex justify-center items-center">
+            <p class="text-white leading-[2.5rem]">
+              The James Webb Space Telescope is the next chapter in spaced-based
+              telescope astronomy. The Webb mission builds on the legacy of the
+              Hubble Space Telescope’s powerful imaging capability and the
+              Spitzer Space Telescope’s ability to detect light beyond the
+              visible spectrum, into the mid-infrared range. Because infrared
+              light travels through dense gas clouds that block visible light
+              (new tab), Webb reveals previously hidden regions of the universe:
+              early galaxies, forming planets, brown dwarfs, and much more.
+            </p>
+          </div>
+          <div
+            class="col-start-2 row-start-2 text-white flex justify-center items-center"
+          >
+            <div>
+              <h3 class="mb-[2.5rem] font-bold text-[1.8rem] text-gray-400">
+                The Largest Telescope Ever Sent into Space
+              </h3>
+              <p class="text-white leading-[2.5rem]">
+                Webb’s innovative design tackles the two main challenges for an
+                infrared telescope: It has to have a large mirror to capture
+                enough light and it has to be kept cold (new tab) to prevent
+                unwanted sources of infrared light from interfering with the
+                light it observes. Webb’s tennis court-sized sunshield protects
+                it from stray heat and light from the Sun, while its large
+                segmented mirror — 18 segments covering 6.5 meters (21.3 feet)
+                at its widest point — enables it to effectively capture infrared
+                light. Launching such a large mirror into space was another huge
+                challenge. The creative engineering answer? An origami-inspired
+                folding telescope (new tab). Both the sunshield and the mirrors
+                were designed to unfold after the telescope separates from its
+                launch vehicle. This video simulates Webb’s journey to its
+                orbiting position beyond the Moon, approximately 1 million miles
+                from Earth
+              </p>
+            </div>
+          </div>
+          <div
+            class="col-start-1 row-start-2 text-white flex justify-center items-center"
+          >
+            <img
+              src="assets/image/picture/photo_a.webp"
+              alt=""
+              class="object-cover w-[35rem] h-[30rem] rounded-[5px]"
+            />
           </div>
         </div>
       </section>
@@ -119,7 +211,7 @@
             KEY FACTS
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[10px] border border-white/20 p-5"
+            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               Premiere Telescope of Next Decade
@@ -130,7 +222,7 @@
             </p>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[10px] border border-white/20 p-5"
+            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               Folding Design
@@ -141,7 +233,7 @@
             </p>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[10px] border border-white/20 p-5"
+            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               1.5 Million km
@@ -152,7 +244,7 @@
             </p>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[10px] border border-white/20 p-5"
+            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               Unprecedented Sensitivity
@@ -165,6 +257,70 @@
         </div>
       </section>
       <section class="bg-black">
+        <div
+          class="flex flex-col items-center max-w-[52.5rem] mx-auto gap-y-[5rem] text-white pt-50 pb-50"
+        >
+          <div>
+            <h3>Major Components</h3>
+            <p>
+              The Observatory is the space-based portion of the James Webb Space
+              Telescope system. It is comprised of the Optical Telescope Element
+              (OTE), the Integrated Science Instrument Module (ISIM) and the
+              Spacecraft Element (SCE) which is made up of the Spacecraft Bus
+              and Sunshield.
+            </p>
+          </div>
+          <div>
+            <img
+              src="assets/image/picture/webb-observatory-components-jpeg.webp"
+              alt=""
+              class="rounded-[5px]"
+            />
+          </div>
+          <div>
+            <h3>Optical Telescope Element OTE</h3>
+            <p>
+              The OTE is the eye of the Observatory that includes the mirrors
+              and support structures such as the backplane as well as other
+              subsystems. The OTE gathers the light coming from space and
+              provides it to the science instruments located in the ISIM.
+            </p>
+          </div>
+          <div>
+            <h3>ISIM and Instruments</h3>
+            <p>
+              The Integrated Science Instrument Module ISIM contains Webb’s
+              cameras and instruments. It integrates four major instruments and
+              numerous subsystems into one payload.
+            </p>
+          </div>
+          <div>
+            <h3>Sunshield</h3>
+            <p>
+              The sunshield separates the observatory into a warm sun-facing
+              side (spacecraft bus) and a cold anti-sun side (OTE and ISIM). The
+              sunshield keeps the heat of the Sun, Earth, and spacecraft bus
+              electronics away from the OTE and ISIM so that these pieces of the
+              Observatory can be kept very cold (The operating temperature has
+              to be kept under 50 K or -370 deg F). Together with the sunshield
+              referred to as the Spacecraft Element (SCE).
+            </p>
+          </div>
+          <div>
+            <h3>Spacecraft Bus</h3>
+            <p>
+              The spacecraft bus provides the support functions for the
+              operation of the Observatory. The bus houses the six major
+              subsystems needed to operate the spacecraft: the Electrical Power
+              Subsystem, the Attitude Control Subsystem, the Communication
+              Subsystem, the Command and Data Handling Subsystem, the Propulsion
+              Subsystem, and the Thermal Control Subsystem. Together with the
+              sunshield referred to as the Spacecraft Element (SCE).
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="bg-black" id="gallery">
         <div class="grid grid-cols-12 grid-rows-5 gap-3 text-white p-20">
           <div
             class="col-span-4 text-gray-400 border-b-2 w-[3.5rem] h-[1.5rem]"
@@ -180,42 +336,42 @@
             <img
               src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.png"
               alt=""
-              class="w-full h-full object-cover rounded-[10px]"
+              class="w-full h-full object-cover rounded-[5px]"
             />
           </div>
           <div class="col-span-4 row-span-3 col-start-5 row-start-2 h-[23rem]">
             <img
               src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.jpg"
               alt=""
-              class="w-full h-full object-cover rounded-[10px]"
+              class="w-full h-full object-cover rounded-[5px]"
             />
           </div>
           <div class="col-span-2 row-span-2 col-start-9 row-start-2 h-[17rem]">
             <img
               src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.png"
               alt=""
-              class="w-full h-full object-cover rounded-[10px]"
+              class="w-full h-full object-cover rounded-[5px]"
             />
           </div>
           <div class="col-span-2 row-span-2 col-start-11 row-start-4 h-[17rem]">
             <img
               src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.jpg"
               alt=""
-              class="w-full h-full object-cover rounded-[10px]"
+              class="w-full h-full object-cover rounded-[5px]"
             />
           </div>
           <div class="col-span-2 row-span-2 col-start-9 row-start-4 h-[17rem]">
             <img
               src="assets/image/picture/53515228026_284bc23683_z.jpg"
               alt=""
-              class="w-full h-full object-cover rounded-[10px]"
+              class="w-full h-full object-cover rounded-[5px]"
             />
           </div>
           <div class="col-span-2 row-span-2 col-start-11 row-start-2 h-[17rem]">
             <img
               src="assets/image/picture/54213487373_da73740475_c.jpg"
               alt=""
-              class="w-full h-full object-cover rounded-[10px]"
+              class="w-full h-full object-cover rounded-[5px]"
             />
           </div>
         </div>
