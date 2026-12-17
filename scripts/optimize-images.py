@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageOps
 
-directory = Path(__file__).resolve().parents[1] / "assets/image/picture"
+directory = Path(__file__).resolve().parents[1] / "assets/images/picture"
 for source in sorted(directory.iterdir()):
     if source.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
         continue

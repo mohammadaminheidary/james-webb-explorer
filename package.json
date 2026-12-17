@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "build": "tailwindcss -i ./assets/style/tailwind.css -o ./assets/style/index.css --minify",
-    "dev": "tailwindcss -i ./assets/style/tailwind.css -o ./assets/style/index.css --watch",
-    "test": "npm run build && node scripts/check-project.mjs"
+    "build": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/index.css --minify",
+    "dev": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/index.css --watch",
+    "test": "npm run build && node scripts/check-project.js"
   },
   "repository": {
     "type": "git",

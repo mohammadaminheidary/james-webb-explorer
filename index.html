@@ -3,14 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/style/index.css" />
+    <link rel="stylesheet" href="assets/css/index.css" />
+    <script src="assets/js/navigation.js" defer></script>
     <title>james webb explorer</title>
   </head>
   <body>
     <header class="site-header fixed">
       <nav class="site-nav" aria-label="Main navigation">
         <a class="site-mark" href="#" aria-label="James Webb Explorer home">
-          <img src="assets/image/logo/james-webb.webp" alt="" width="40" height="40" />
+          <img src="assets/images/logo/james-webb.webp" alt="" width="40" height="40" />
         </a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-links">
           <span aria-hidden="true"></span>
@@ -39,7 +40,7 @@
         </div>
         <div class="hero-art">
           <img
-            src="assets/image/picture/ChatGPT Image Aug 5, 2026, 09_41_18 PM.webp"
+            src="assets/images/picture/ChatGPT Image Aug 5, 2026, 09_41_18 PM.webp"
             alt="james-webb-image"
             width="1717"
             height="916"
@@ -108,7 +109,7 @@
         <div class="overview-grid">
           <div>
             <img
-              src="assets/image/picture/photo_a.webp"
+              src="assets/images/picture/photo_a.webp"
               alt=""
               width="1920"
               height="1440"
@@ -223,7 +224,7 @@
           </div>
           <div>
             <img
-              src="assets/image/picture/webb-observatory-components-jpeg.webp"
+              src="assets/images/picture/webb-observatory-components-jpeg.webp"
               alt=""
               width="1200"
               height="472"
@@ -277,52 +278,32 @@
         <div class="section-divider" aria-hidden="true"></div>
         <div class="gallery-heading text-gray-400">
           <h2 class="text-[1.7rem] underline underline-offset-12 tracking-[0.2rem] select-none">Gallery</h2>
-          <a href="page/gallery.html" class="gallery-link" aria-label="Gallery">
-            <img src="assets/image/icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.webp" alt="" width="24" height="24" />
+          <a href="pages/gallery.html" class="gallery-link" aria-label="Gallery">
+            <img src="assets/images/icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.webp" alt="" width="24" height="24" />
           </a>
         </div>
         <div class="gallery-grid">
           <div class="gallery-featured">
-            <img src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp" alt="" />
+            <img src="assets/images/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp" alt="" />
           </div>
           <div class="gallery-wide">
-            <img src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp" alt="" />
+            <img src="assets/images/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp" alt="" />
           </div>
           <div>
-            <img src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp" alt="" />
+            <img src="assets/images/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp" alt="" />
           </div>
           <div>
-            <img src="assets/image/picture/54213487373_da73740475_c.webp" alt="" />
+            <img src="assets/images/picture/54213487373_da73740475_c.webp" alt="" />
           </div>
           <div>
-            <img src="assets/image/picture/53515228026_284bc23683_z.webp" alt="" />
+            <img src="assets/images/picture/53515228026_284bc23683_z.webp" alt="" />
           </div>
           <div>
-            <img src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.webp" alt="" />
+            <img src="assets/images/picture/spacex-tKs_2sB55oqAg-unsplash.webp" alt="" />
           </div>
         </div>
       </section>
     </main>
     <footer></footer>
-    <script>
-      const nav = document.querySelector('.site-nav');
-      const toggle = nav.querySelector('.nav-toggle');
-      const links = nav.querySelector('.site-links');
-
-      nav.dataset.menu = '';
-      toggle.addEventListener('click', () => {
-        const expanded = toggle.getAttribute('aria-expanded') === 'true';
-        toggle.setAttribute('aria-expanded', String(!expanded));
-      });
-      links.addEventListener('click', (event) => {
-        if (event.target.closest('a')) toggle.setAttribute('aria-expanded', 'false');
-      });
-      nav.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-          toggle.setAttribute('aria-expanded', 'false');
-          toggle.focus();
-        }
-      });
-    </script>
   </body>
 </html>

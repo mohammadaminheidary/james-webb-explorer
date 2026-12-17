@@ -1,6 +1,6 @@
 @import "tailwindcss" source(none);
 @source "../../index.html";
-@source "../../page";
+@source "../../pages";
 
 @font-face {
   font-family: "Space Grotesk";
@@ -250,7 +250,7 @@ button:focus-visible {
 }
 
 .key-background {
-  background: #0d1016 url("../image/picture/jeremy-perkins-uhjiu8FjnsQ-unsplash.webp") center / cover;
+  background: #0d1016 url("../images/picture/jeremy-perkins-uhjiu8FjnsQ-unsplash.webp") center / cover;
   border-block: 1px solid rgb(255 255 255 / 10%);
 }
 
