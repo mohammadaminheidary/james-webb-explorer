@@ -408,6 +408,7 @@ button:focus-visible {
     position: relative;
     inset: auto;
     z-index: -1;
+    width: 100%;
     aspect-ratio: 1.5;
     max-height: 21rem;
     mask-image: linear-gradient(transparent, #000 32%);
