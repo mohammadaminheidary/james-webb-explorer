@@ -1,0 +1,165 @@
+/* Keep the home page the same width while the splash locks scrolling. */
+html {
+  scrollbar-gutter: stable;
+}
+
+html[data-webb-intro] {
+  --webb-hold: 1450ms;
+  --webb-exit: 420ms;
+  --webb-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  background: #07090e;
+}
+
+html[data-webb-intro],
+html[data-webb-intro] body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+html[data-webb-intro="pending"] [data-webb-content] {
+  visibility: hidden;
+}
+
+.webb-loader {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  place-items: center;
+  overflow: hidden;
+  padding: 1rem;
+  background:
+    radial-gradient(ellipse at 50% 43%, #172032 0%, #0b101a 43%, transparent 76%),
+    #07090e;
+  touch-action: none;
+}
+
+.webb-loader:not([hidden]) {
+  display: grid;
+}
+
+.webb-loader::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    radial-gradient(circle at 14% 27%, #d0dbf2 0.5px, transparent 1.3px),
+    radial-gradient(circle at 21% 68%, #7e90ad 0.5px, transparent 1.2px),
+    radial-gradient(circle at 28% 19%, #8a9cbd 0.5px, transparent 1.2px),
+    radial-gradient(circle at 33% 47%, #8ca1c1 0.5px, transparent 1.1px),
+    radial-gradient(circle at 38% 78%, #c0cbea 0.6px, transparent 1.4px),
+    radial-gradient(circle at 63% 16%, #c0cbea 0.7px, transparent 1.5px),
+    radial-gradient(circle at 68% 72%, #8192b4 0.5px, transparent 1.2px),
+    radial-gradient(circle at 77% 34%, #9caecb 0.6px, transparent 1.3px),
+    radial-gradient(circle at 84% 62%, #c0cbea 0.6px, transparent 1.3px),
+    radial-gradient(circle at 90% 42%, #8a9cbd 0.5px, transparent 1.2px);
+  opacity: 0.64;
+  pointer-events: none;
+}
+
+.webb-loader-scene {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+  text-align: center;
+}
+
+.webb-mirror {
+  display: block;
+  width: clamp(8rem, 58vmin, 22rem);
+  max-width: 100%;
+  height: auto;
+}
+
+.webb-mirror-guides {
+  stroke: #e6c79b;
+  stroke-width: 0.65;
+  opacity: 0.26;
+}
+
+.webb-mirror-segments {
+  stroke: #fff0bc;
+  stroke-width: 0.55;
+  stroke-opacity: 0.55;
+}
+
+.webb-segment {
+  /* Scaling around the SVG center moves each segment along its radius. */
+  transform-box: view-box;
+  transform-origin: center;
+}
+
+.webb-mirror-halo {
+  opacity: 0.68;
+}
+
+.webb-loader-title {
+  margin: 0;
+  padding-inline-start: 0.32em;
+  color: #f8e7c4;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(0.6875rem, 2.65vw, 1rem);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+
+html[data-webb-intro="playing"] .webb-loader {
+  animation: webb-loader-exit var(--webb-exit) ease-in-out var(--webb-hold) both;
+}
+
+@keyframes webb-loader-exit {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-webb-intro="playing"] .webb-segment {
+    animation: webb-segment-in 350ms var(--webb-ease) calc(55ms + var(--step) * 29ms) both;
+  }
+
+  html[data-webb-intro="playing"] .webb-mirror-halo {
+    animation: webb-halo-in 650ms ease-out 720ms both;
+  }
+
+  html[data-webb-intro="playing"] .webb-loader-title {
+    animation: webb-fade-in 340ms ease-out 920ms both;
+  }
+
+  html[data-webb-intro="playing"] .hero-art {
+    animation: webb-fade-in 340ms ease-out var(--webb-hold) both;
+  }
+
+  html[data-webb-intro="playing"] .hero-copy {
+    animation: webb-copy-in 360ms var(--webb-ease) calc(var(--webb-hold) + 60ms) both;
+  }
+
+  @keyframes webb-segment-in {
+    from { opacity: 0; transform: scale(0.68); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes webb-halo-in {
+    0% { opacity: 0.2; }
+    40% { opacity: 1; }
+    100% { opacity: 0.68; }
+  }
+
+  @keyframes webb-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes webb-copy-in {
+    from { opacity: 0; transform: translateY(0.5rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-webb-intro] {
+    --webb-hold: 230ms;
+    --webb-exit: 150ms;
+  }
+}

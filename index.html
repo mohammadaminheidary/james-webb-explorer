@@ -3,12 +3,111 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="assets/js/page-loader.js"></script>
     <link rel="stylesheet" href="assets/css/index.css" />
+    <link rel="stylesheet" href="assets/css/page-loader.css" />
     <script src="assets/js/navigation.js" defer></script>
     <title>james webb explorer</title>
   </head>
   <body>
-    <header class="site-header fixed">
+    <div class="webb-loader" aria-hidden="true" hidden>
+      <div class="webb-loader-scene">
+        <svg class="webb-mirror" viewBox="26 26 332 332" width="332" height="332" focusable="false">
+          <defs>
+            <path id="webb-mirror-segment" d="M0-26.5 22.9-13.25v26.5L0 26.5l-22.9-13.25v-26.5Z" />
+            <linearGradient id="webb-mirror-gold" x2="94%" y2="82%">
+              <stop stop-color="#fff0b6" />
+              <stop offset="46%" stop-color="#ddb46a" />
+              <stop offset="100%" stop-color="#976021" />
+            </linearGradient>
+            <linearGradient id="webb-mirror-light" x2="88%" y2="96%">
+              <stop stop-color="#fff6d0" />
+              <stop offset="45%" stop-color="#edc882" />
+              <stop offset="100%" stop-color="#ae7330" />
+            </linearGradient>
+            <linearGradient id="webb-mirror-bronze" x2="100%" y2="82%">
+              <stop stop-color="#f6db98" />
+              <stop offset="46%" stop-color="#c9954e" />
+              <stop offset="100%" stop-color="#80501f" />
+            </linearGradient>
+            <radialGradient id="webb-mirror-halo">
+              <stop stop-color="#e9b966" stop-opacity=".22" />
+              <stop offset="58%" stop-color="#ca8a43" stop-opacity=".08" />
+              <stop offset="100%" stop-color="#ca8a43" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <circle class="webb-mirror-halo" cx="192" cy="192" r="164" fill="url(#webb-mirror-halo)" />
+          <g class="webb-mirror-guides" fill="none">
+            <circle cx="192" cy="192" r="126" stroke-dasharray="1 5" />
+            <circle cx="192" cy="192" r="149" />
+            <path d="M192 37v12m0 286v12M37 192h12m286 0h12" />
+            <path d="M83 83l6 6m206 206 6 6M83 301l6-6M295 89l6-6" />
+          </g>
+
+          <!-- Six inner segments, then twelve outer segments. The center stays open. -->
+          <g class="webb-mirror-segments">
+            <g class="webb-segment" style="--step: 0">
+              <use href="#webb-mirror-segment" x="168.25" y="150.9" fill="url(#webb-mirror-light)" />
+            </g>
+            <g class="webb-segment" style="--step: 1">
+              <use href="#webb-mirror-segment" x="215.75" y="150.9" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 2">
+              <use href="#webb-mirror-segment" x="239.5" y="192" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 3">
+              <use href="#webb-mirror-segment" x="215.75" y="233.1" fill="url(#webb-mirror-bronze)" />
+            </g>
+            <g class="webb-segment" style="--step: 4">
+              <use href="#webb-mirror-segment" x="168.25" y="233.1" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 5">
+              <use href="#webb-mirror-segment" x="144.5" y="192" fill="url(#webb-mirror-light)" />
+            </g>
+
+            <g class="webb-segment" style="--step: 6">
+              <use href="#webb-mirror-segment" x="192" y="109.8" fill="url(#webb-mirror-light)" />
+            </g>
+            <g class="webb-segment" style="--step: 7">
+              <use href="#webb-mirror-segment" x="239.5" y="109.8" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 8">
+              <use href="#webb-mirror-segment" x="263.25" y="150.9" fill="url(#webb-mirror-bronze)" />
+            </g>
+            <g class="webb-segment" style="--step: 9">
+              <use href="#webb-mirror-segment" x="287" y="192" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 10">
+              <use href="#webb-mirror-segment" x="263.25" y="233.1" fill="url(#webb-mirror-bronze)" />
+            </g>
+            <g class="webb-segment" style="--step: 11">
+              <use href="#webb-mirror-segment" x="239.5" y="274.2" fill="url(#webb-mirror-bronze)" />
+            </g>
+            <g class="webb-segment" style="--step: 12">
+              <use href="#webb-mirror-segment" x="192" y="274.2" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 13">
+              <use href="#webb-mirror-segment" x="144.5" y="274.2" fill="url(#webb-mirror-bronze)" />
+            </g>
+            <g class="webb-segment" style="--step: 14">
+              <use href="#webb-mirror-segment" x="120.75" y="233.1" fill="url(#webb-mirror-gold)" />
+            </g>
+            <g class="webb-segment" style="--step: 15">
+              <use href="#webb-mirror-segment" x="97" y="192" fill="url(#webb-mirror-light)" />
+            </g>
+            <g class="webb-segment" style="--step: 16">
+              <use href="#webb-mirror-segment" x="120.75" y="150.9" fill="url(#webb-mirror-light)" />
+            </g>
+            <g class="webb-segment" style="--step: 17">
+              <use href="#webb-mirror-segment" x="144.5" y="109.8" fill="url(#webb-mirror-gold)" />
+            </g>
+          </g>
+        </svg>
+        <p class="webb-loader-title">James Webb Explorer</p>
+      </div>
+    </div>
+    <header class="site-header fixed" data-webb-content>
       <nav class="site-nav" aria-label="Main navigation">
         <a class="site-mark" href="#" aria-label="James Webb Explorer home">
           <img src="assets/images/logo/james-webb.webp" alt="" width="40" height="40" />
@@ -25,7 +124,7 @@
         </div>
       </nav>
     </header>
-    <main>
+    <main data-webb-content>
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <h1 id="hero-title">james webb <span>space Telescope</span></h1>
