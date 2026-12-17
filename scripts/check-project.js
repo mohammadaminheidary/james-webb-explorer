@@ -41,7 +41,14 @@ if (!css.includes('.fixed') || !css.includes('.key-background')) {
   throw new Error('Tailwind output is missing expected styles');
 }
 
-for (const file of readdirSync(resolve(root, 'assets/js'))) {
-  if (extname(file) === '.js') execFileSync(process.execPath, ['--check', resolve(root, 'assets/js', file)]);
+const jsDirectory = resolve(root, 'assets/js');
+for (const file of readdirSync(jsDirectory)) {
+  if (extname(file) !== '.js') continue;
+  const source = resolve(jsDirectory, file);
+  execFileSync(process.execPath, ['--check', source]);
+  const javascript = readFileSync(source, 'utf8');
+  for (const [, reference] of javascript.matchAll(/^\s*import\s+(?:[^'";]+?\sfrom\s+)?['"](\.[^'"]+)['"]/gm)) {
+    checkReference(reference, source);
+  }
 }
 console.log(`Project check passed: ${htmlFiles.length} HTML files, ${referenceCount} local references and JavaScript syntax.`);
