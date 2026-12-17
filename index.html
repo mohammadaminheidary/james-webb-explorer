@@ -48,22 +48,22 @@
         </div>
       </section>
       <section id="about">
-        <div
-          class="grid grid-cols-10 grid-rows-6 gap-2 text-white bg-black pl-20 pr-20 pt-50 pb-20"
-        >
+        <div class="section-shell about-grid text-white">
           <div
-            class="col-span-5 row-span-6 rounded-[5px] bg-white/5 border border-white/10 p-6 leading-relaxed transition-all duration-300  hover:border-white/60"
+            class="about-intro rounded-[5px] bg-white/5 border border-white/10 leading-relaxed transition-colors duration-300 hover:border-white/60"
           >
-          <p class="selection:bg-white selection:text-black">Webb studies every phase in the history of our Universe, ranging
-            from the first luminous glows after the Big Bang, to the formation
-            of solar systems capable of supporting life on planets like Earth,
-            to the evolution of our own Solar System. Webb launched on Dec. 25th
-            2021. It does not orbit around the Earth like the Hubble Space
-            Telescope, it orbits the Sun 1.5 million kilometers away.</p>
+            <p class="selection:bg-white selection:text-black">
+              Webb studies every phase in the history of our Universe, ranging
+              from the first luminous glows after the Big Bang, to the formation
+              of solar systems capable of supporting life on planets like Earth,
+              to the evolution of our own Solar System. Webb launched on Dec. 25th
+              2021. It does not orbit around the Earth like the Hubble Space
+              Telescope, it orbits the Sun 1.5 million kilometers away.
+            </p>
           </div>
-          <div class="col-span-1 row-span-6 col-start-6"></div>
           <div
-            class="col-span-2 row-span-3 col-start-7 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4 transition-all duration-300  hover:border-white/60">
+            class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
+          >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Mission Type
             </span>
@@ -72,7 +72,7 @@
             </span>
           </div>
           <div
-            class="col-span-2 row-span-3 col-start-9 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4 transition-all duration-300  hover:border-white/60"
+            class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Arrival at L2
@@ -82,17 +82,17 @@
             </span>
           </div>
           <div
-            class="col-span-2 row-span-3 col-start-7 row-start-4 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4 transition-all duration-300  hover:border-white/60"
+            class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Launch
             </span>
             <span class="text-lg font-semibold tracking-[0.1rem] select-none">
-              Dec 25, 2021 
+              Dec 25, 2021
             </span>
           </div>
           <div
-            class="col-span-2 row-span-3 col-start-9 row-start-4 rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center pl-4 transition-all duration-300  hover:border-white/60"
+            class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Partners
@@ -103,69 +103,67 @@
           </div>
         </div>
       </section>
-      <section class="bg-black selection:bg-white selection:text-black">
-  <div class="flex justify-center pt-20">
-    <span class="block w-[50rem] h-px bg-gray-400"></span>
-  </div>
-  <div class="grid grid-cols-2 grid-rows-2 gap-4 pl-20 pr-20 pb-50">
-    <div class="row-span-2 flex justify-center items-center">
-      <img
-        src="assets/image/picture/photo_a.webp"
-        alt=""
-        class="object-cover w-[35rem] h-[30rem] rounded-[5px]"
-      />
-    </div>
-    <div class="flex justify-center items-center">
-      <p class="text-white leading-loose">
-        The James Webb Space Telescope is the next chapter in spaced-based
-        telescope astronomy. The Webb mission builds on the legacy of the
-        Hubble Space Telescope’s powerful imaging capability and the
-        Spitzer Space Telescope’s ability to detect light beyond the
-        visible spectrum, into the mid-infrared range. Because infrared
-        light travels through dense gas clouds that block visible light
-        (new tab), Webb reveals previously hidden regions of the universe:
-        early galaxies, forming planets, brown dwarfs, and much more.
-      </p>
-    </div>
-    <div class="col-start-2 text-white flex justify-center items-center">
-      <div>
-        <h3
-          class="pb-[1rem] font-bold text-[1.8rem] text-gray-400 tracking-[0.2rem]"
-        >
-          The Largest Telescope Ever Sent into Space
-        </h3>
+      <section class="section-shell overview selection:bg-white selection:text-black">
+        <div class="section-divider" aria-hidden="true"></div>
+        <div class="overview-grid">
+          <div>
+            <img
+              src="assets/image/picture/photo_a.webp"
+              alt=""
+              width="1920"
+              height="1440"
+              class="overview-image rounded-[5px]"
+            />
+          </div>
+          <div class="overview-copy text-white">
+            <p class="leading-loose">
+              The James Webb Space Telescope is the next chapter in spaced-based
+              telescope astronomy. The Webb mission builds on the legacy of the
+              Hubble Space Telescope’s powerful imaging capability and the
+              Spitzer Space Telescope’s ability to detect light beyond the
+              visible spectrum, into the mid-infrared range. Because infrared
+              light travels through dense gas clouds that block visible light
+              (new tab), Webb reveals previously hidden regions of the universe:
+              early galaxies, forming planets, brown dwarfs, and much more.
+            </p>
+            <div>
+              <h2
+                class="pb-[1rem] font-bold text-[1.8rem] text-gray-400 tracking-[0.2rem]"
+              >
+                The Largest Telescope Ever Sent into Space
+              </h2>
 
-        <p class="text-white leading-loose">
-          Webb’s innovative design tackles the two main challenges for an
-          infrared telescope: It has to have a large mirror to capture
-          enough light and it has to be kept cold (new tab) to prevent
-          unwanted sources of infrared light from interfering with the
-          light it observes. Webb’s tennis court-sized sunshield protects
-          it from stray heat and light from the Sun, while its large
-          segmented mirror — 18 segments covering 6.5 meters (21.3 feet)
-          at its widest point — enables it to effectively capture infrared
-          light. Launching such a large mirror into space was another huge
-          challenge. The creative engineering answer? An origami-inspired
-          folding telescope (new tab). Both the sunshield and the mirrors
-          were designed to unfold after the telescope separates from its
-          launch vehicle. This video simulates Webb’s journey to its
-          orbiting position beyond the Moon, approximately 1 million miles
-          from Earth
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
+              <p class="text-white leading-loose">
+                Webb’s innovative design tackles the two main challenges for an
+                infrared telescope: It has to have a large mirror to capture
+                enough light and it has to be kept cold (new tab) to prevent
+                unwanted sources of infrared light from interfering with the
+                light it observes. Webb’s tennis court-sized sunshield protects
+                it from stray heat and light from the Sun, while its large
+                segmented mirror — 18 segments covering 6.5 meters (21.3 feet)
+                at its widest point — enables it to effectively capture infrared
+                light. Launching such a large mirror into space was another huge
+                challenge. The creative engineering answer? An origami-inspired
+                folding telescope (new tab). Both the sunshield and the mirrors
+                were designed to unfold after the telescope separates from its
+                launch vehicle. This video simulates Webb’s journey to its
+                orbiting position beyond the Moon, approximately 1 million miles
+                from Earth
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
       <section
         class="key-background select-none"
         id="key"
       >
-        <div class="grid grid-cols-4 grid-rows-5 gap-4 text-white p-20">
-          <div class="text-gray-400 tracking-[0.8rem]">
-            <h3 class="text-[1.5rem] underline underline-offset-12">KEY FACTS</h3>
+        <div class="section-shell key-grid text-white">
+          <div class="key-heading text-gray-400 tracking-[0.35rem]">
+            <h2 class="text-[1.5rem] underline underline-offset-12">KEY FACTS</h2>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5 transition-all duration-300  hover:border-white/60 hover:scale-101"
+            class="key-card rounded-[5px] border border-white/20 p-5 transition-colors duration-300 hover:border-white/60"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               Premiere Telescope of Next Decade
@@ -176,7 +174,7 @@
             </p>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5 transition-all duration-300  hover:border-white/60 hover:scale-101"
+            class="key-card rounded-[5px] border border-white/20 p-5 transition-colors duration-300 hover:border-white/60"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               Folding Design
@@ -187,7 +185,7 @@
             </p>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5 transition-all duration-300  hover:border-white/60 hover:scale-101"
+            class="key-card rounded-[5px] border border-white/20 p-5 transition-colors duration-300 hover:border-white/60"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               1.5 Million km
@@ -198,7 +196,7 @@
             </p>
           </div>
           <div
-            class="row-span-3 row-start-3 bg-transparent backdrop-blur-[4px] rounded-[5px] border border-white/20 p-5 transition-all duration-300  hover:border-white/60 hover:scale-101"
+            class="key-card rounded-[5px] border border-white/20 p-5 transition-colors duration-300 hover:border-white/60"
           >
             <h3 class="text-gray-400 tracking-[0.2rem] font-bold">
               Unprecedented Sensitivity
@@ -210,11 +208,11 @@
           </div>
         </div>
       </section>
-      <section class="bg-black selection:bg-white selection:text-black" id="components">
+      <section class="selection:bg-white selection:text-black" id="components">
         <div
-          class="flex flex-col items-center max-w-[52.5rem] mx-auto gap-y-[5rem] text-white pt-50 pb-50">
+          class="section-shell components-content text-white">
           <div>
-            <h3 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">Major Components</h3>
+            <h2 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">Major Components</h2>
             <p class="leading-loose">
               The Observatory is the space-based portion of the James Webb Space
               Telescope system. It is comprised of the Optical Telescope Element
@@ -227,6 +225,8 @@
             <img
               src="assets/image/picture/webb-observatory-components-jpeg.webp"
               alt=""
+              width="1200"
+              height="472"
               class="rounded-[5px]"
             />
           </div>
@@ -272,66 +272,57 @@
             </p>
           </div>
         </div>
-        <div class="flex justify-center pb-20">
-          <span class="block w-[50rem] h-px bg-gray-400"></span>
+      </section>
+      <section class="section-shell gallery" id="gallery">
+        <div class="section-divider" aria-hidden="true"></div>
+        <div class="gallery-heading text-gray-400">
+          <h2 class="text-[1.7rem] underline underline-offset-12 tracking-[0.2rem] select-none">Gallery</h2>
+          <a href="page/gallery.html" class="gallery-link" aria-label="Gallery">
+            <img src="assets/image/icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.webp" alt="" width="24" height="24" />
+          </a>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-featured">
+            <img src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp" alt="" />
+          </div>
+          <div class="gallery-wide">
+            <img src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp" alt="" />
+          </div>
+          <div>
+            <img src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp" alt="" />
+          </div>
+          <div>
+            <img src="assets/image/picture/54213487373_da73740475_c.webp" alt="" />
+          </div>
+          <div>
+            <img src="assets/image/picture/53515228026_284bc23683_z.webp" alt="" />
+          </div>
+          <div>
+            <img src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.webp" alt="" />
+          </div>
         </div>
       </section>
-<section class="bg-black" id="gallery">
-  <div class="flex justify-between items-center text-gray-400 pl-20 pr-20"> 
-    <h3 class="text-[1.7rem] underline underline-offset-12 tracking-[0.2rem]  select-none">Gallery</h3>
-      <a
-        href="page/gallery.html"
-        class="underline underline-offset-5 text-[1rem]">
-        <img src="assets/image/icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.webp" alt="">
-        </a>
-      </div>
-  <div class="grid grid-cols-6 grid-rows-2 gap-4 text-white pl-20 pr-20 mt-15">
-    <div class="col-start-6 row-start-1 h-[17rem]">
-      <img
-        src="assets/image/picture/54213487373_da73740475_c.webp"
-        alt=""
-        class="w-full h-full object-cover rounded-[5px]"
-      />
-    </div>
-    <div class="col-start-5 row-start-1 h-[17rem]">
-      <img
-        src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp"
-        alt=""
-        class="w-full h-full object-cover rounded-[5px]"
-      />
-    </div>
-    <div class="col-start-5 row-start-2 h-[17rem]">
-      <img
-        src="assets/image/picture/53515228026_284bc23683_z.webp"
-        alt=""
-        class="w-full h-full object-cover rounded-[5px]"
-      />
-    </div>
-    <div class="col-start-6 row-start-2 h-[17rem]">
-      <img
-        src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.webp"
-        alt=""
-        class="w-full h-full object-cover rounded-[5px]"
-      />
-    </div>
-    <div class="col-span-2 col-start-3 row-start-1 h-[17rem]">
-      <img
-        src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp"
-        alt=""
-        class="w-full h-full object-cover rounded-[5px]"
-      />
-    </div>
-    <div class="col-span-2 row-span-2 col-start-1 row-start-1 h-[34.25rem]">
-      <img
-        src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp"
-        alt=""
-        class="w-full h-full object-cover rounded-[5px]"
-      />
-    </div>
-
-  </div>
-</section>
     </main>
     <footer></footer>
+    <script>
+      const nav = document.querySelector('.site-nav');
+      const toggle = nav.querySelector('.nav-toggle');
+      const links = nav.querySelector('.site-links');
+
+      nav.dataset.menu = '';
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+      });
+      links.addEventListener('click', (event) => {
+        if (event.target.closest('a')) toggle.setAttribute('aria-expanded', 'false');
+      });
+      nav.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.focus();
+        }
+      });
+    </script>
   </body>
 </html>
