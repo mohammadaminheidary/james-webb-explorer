@@ -1,0 +1,27 @@
+{
+  "name": "james-webb-explorer",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tailwindcss -i ./assets/style/tailwind.css -o ./assets/style/index.css --minify",
+    "dev": "tailwindcss -i ./assets/style/tailwind.css -o ./assets/style/index.css --watch",
+    "test": "npm run build && node scripts/check-project.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammadaminheidary/james-webb-explorer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mohammadaminheidary/james-webb-explorer/issues"
+  },
+  "homepage": "https://github.com/mohammadaminheidary/james-webb-explorer#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

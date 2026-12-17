@@ -3,124 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <style>
-      @font-face {
-        font-family: "Space Grotesk";
-        src: url("/assets/fonts/Inter_Space_Grotesk/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf")
-          format("truetype");
-        font-weight: 900;
-      }
-
-      @font-face {
-        font-family: "Inter";
-        src: url("/assets/fonts/Inter_Space_Grotesk/Inter/Inter-VariableFont_opsz,wght.ttf")
-          format("truetype");
-        font-weight: 400;
-      }
-
-      h1,h3, a{
-        font-family: "Space Grotesk", sans-serif;
-      }
-      h2, p{
-        font-family: "Inter";
-      }
-    </style>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-      </style>
-          <script>
-            tailwind.config = {
-              theme: {
-                extend: {
-                  fontFamily: {
-                    title: ["Space Grotesk", "sans-serif"],
-                    body: ["Inter", "sans-serif"],
-                  },
-                },
-              },
-            };
-    </script>
+    <link rel="stylesheet" href="assets/style/index.css" />
     <title>james webb explorer</title>
   </head>
   <body>
-    <header>
-      <nav
-        class="fixed top-0 left-0 z-50 w-full flex justify-between items-center bg-transparent backdrop-blur-md text-white py-3 border-b border-white/10 select-none"
-      >
-        <div class="pl-[5rem]">
-          <a href="#" class="border-b border-white hover:scale-[1.1]">Home</a>
-          <a href="#about" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
-            >About</a
-          >
-          <a href="#key" class="border-b border-white hover:scale-[1.1] ml-[5rem]"
-            >KeyFacts</a
-          >
-          <a href="#components" class="border-b border-white hover:scale-[1.1] ml-[5rem]">Components</a>
-          <a
-            href="#gallery"
-            class="border-b border-white hover:scale-[1.1] ml-[5rem]"
-            >Gallery</a
-          >
-        </div>
-        <div class="pr-[5rem]">
-          <img
-            src="assets/image/logo/james-webb.png"
-            alt=""
-            width="50px"
-            height="50px"
-          />
+    <header class="site-header fixed">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="site-mark" href="#" aria-label="James Webb Explorer home">
+          <img src="assets/image/logo/james-webb.webp" alt="" width="40" height="40" />
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-links">
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="site-links" id="site-links">
+          <a href="#">Home</a>
+          <a href="#about">About</a>
+          <a href="#key">KeyFacts</a>
+          <a href="#components">Components</a>
+          <a href="#gallery">Gallery</a>
         </div>
       </nav>
     </header>
     <main>
-      <section class="flex items-center ">
-        <div class="w-full">
-          <img
-            src="assets/image/picture/ChatGPT Image Aug 5, 2026, 09_41_18 PM.png"
-            alt="james-webb-image"
-            class="w-full h-[57rem] object-cover"
-          />
-        </div>
-        <div
-          class="absolute w-[60rem] h-[35rem] left-[10rem] bg-transparent backdrop-blur-[8px] border border-white/20 rounded-[20px] flex justify-center flex-col pl-[5rem] selection:bg-white selection:text-black
-          transition-all duration-500 ease-out
-          hover:backdrop-blur-[10px] hover:border-white/20 hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.3)]"
-        >
-          <h1 class="text-white text-[3.5rem] leading-[1.7] cursor-default">
-    <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">j</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">a</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">m</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">e</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">s</span>
-  <br />
-
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">w</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">e</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">b</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">b</span>
-  <br />
-
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">s</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">p</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">a</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">c</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">e</span>
-  <br />
-
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">T</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">e</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">l</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">e</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">s</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">c</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">o</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">p</span>
-  <span class="inline-block transition-all duration-300 hover:text-gray-400 hover:scale-105">e</span>
-          </h1>
-          <h2 class="text-white leading-[1.6] text-[1.1rem]">
-            Webb is the premier observatory of the next decade, <br />
-            serving thousands of astronomers worldwide. It studies <br />
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">james webb <span>space Telescope</span></h1>
+          <p>
+            Webb is the premier observatory of the next decade,
+            serving thousands of astronomers worldwide. It studies
             every phase in the history of our Universe.
-          </h2>
+          </p>
+          <a class="hero-scroll" href="#about" aria-label="About">
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+        <div class="hero-art">
+          <img
+            src="assets/image/picture/ChatGPT Image Aug 5, 2026, 09_41_18 PM.webp"
+            alt="james-webb-image"
+            width="1717"
+            height="916"
+            fetchpriority="high"
+          />
         </div>
       </section>
       <section id="about">
@@ -233,7 +157,7 @@
   </div>
 </section>
       <section
-        class="bg-[url(/assets/image/picture/jeremy-perkins-uhjiu8FjnsQ-unsplash.jpg)] select-none"
+        class="key-background select-none"
         id="key"
       >
         <div class="grid grid-cols-4 grid-rows-5 gap-4 text-white p-20">
@@ -358,48 +282,48 @@
       <a
         href="page/gallery.html"
         class="underline underline-offset-5 text-[1rem]">
-        <img src="assets/image/icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
+        <img src="assets/image/icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.webp" alt="">
         </a>
       </div>
   <div class="grid grid-cols-6 grid-rows-2 gap-4 text-white pl-20 pr-20 mt-15">
     <div class="col-start-6 row-start-1 h-[17rem]">
       <img
-        src="assets/image/picture/54213487373_da73740475_c.jpg"
+        src="assets/image/picture/54213487373_da73740475_c.webp"
         alt=""
         class="w-full h-full object-cover rounded-[5px]"
       />
     </div>
     <div class="col-start-5 row-start-1 h-[17rem]">
       <img
-        src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.png"
+        src="assets/image/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp"
         alt=""
         class="w-full h-full object-cover rounded-[5px]"
       />
     </div>
     <div class="col-start-5 row-start-2 h-[17rem]">
       <img
-        src="assets/image/picture/53515228026_284bc23683_z.jpg"
+        src="assets/image/picture/53515228026_284bc23683_z.webp"
         alt=""
         class="w-full h-full object-cover rounded-[5px]"
       />
     </div>
     <div class="col-start-6 row-start-2 h-[17rem]">
       <img
-        src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.jpg"
+        src="assets/image/picture/spacex-tKs_2sB55oqAg-unsplash.webp"
         alt=""
         class="w-full h-full object-cover rounded-[5px]"
       />
     </div>
     <div class="col-span-2 col-start-3 row-start-1 h-[17rem]">
       <img
-        src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.jpg"
+        src="assets/image/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp"
         alt=""
         class="w-full h-full object-cover rounded-[5px]"
       />
     </div>
     <div class="col-span-2 row-span-2 col-start-1 row-start-1 h-[34.25rem]">
       <img
-        src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.png"
+        src="assets/image/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp"
         alt=""
         class="w-full h-full object-cover rounded-[5px]"
       />

@@ -1,0 +1,206 @@
+@import "tailwindcss" source(none);
+@source "../../index.html";
+@source "../../page";
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/Inter_Space_Grotesk/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter_Space_Grotesk/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+h1, h2, h3, a {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+p {
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --page-edge: clamp(1rem, 3.125vw, 3rem);
+  --header-height: 4.5rem;
+  --section-spacing: clamp(3rem, 8vw, 7rem);
+  --accent: #e6c79b;
+  color-scheme: dark;
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+}
+
+body {
+  color: #f5f3ee;
+  background: #080a0e;
+}
+
+main {
+  padding-top: var(--header-height);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.site-header {
+  inset: 0 0 auto;
+  z-index: 10;
+  background: rgb(8 10 14 / 94%);
+  border-bottom: 1px solid rgb(255 255 255 / 10%);
+  backdrop-filter: blur(12px);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(calc(100% - 2 * var(--page-edge)), 90rem);
+  min-height: var(--header-height);
+  margin-inline: auto;
+}
+
+.site-mark {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: none;
+}
+
+.site-links {
+  display: flex;
+  gap: clamp(1rem, 2.6vw, 2.5rem);
+}
+
+.site-links a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: #d5d8df;
+  font-size: 0.875rem;
+}
+
+.site-links a:hover,
+.site-links a:focus-visible {
+  color: var(--accent);
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  width: min(calc(100% - 2 * var(--page-edge)), 90rem);
+  min-height: clamp(34rem, min(81svh, 56vw), 46rem);
+  margin: clamp(1rem, 2.4vw, 2rem) auto 0;
+  overflow: hidden;
+  border: 1px solid #272b32;
+  border-radius: 1.25rem;
+  background: #080d15;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  padding: clamp(2rem, 5.3vw, 5.25rem);
+}
+
+.hero h1 {
+  width: fit-content;
+  font-size: clamp(3.5rem, 7.5vw, 7.25rem);
+  font-weight: 500;
+  letter-spacing: -0.078em;
+  line-height: 0.96;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--accent);
+}
+
+.hero p {
+  max-width: 41ch;
+  margin-top: clamp(1.25rem, 2.2vw, 2rem);
+  color: #c9cdd7;
+  font-size: clamp(0.9375rem, 1.35vw, 1.125rem);
+  line-height: 1.65;
+}
+
+.hero-art {
+  position: absolute;
+  inset: 0 0 0 17%;
+  mask-image: linear-gradient(90deg, transparent, #000 27%);
+}
+
+.hero-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  filter: brightness(1.17);
+}
+
+.hero-art::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    linear-gradient(90deg, rgb(8 13 21 / 65%), rgb(8 13 21 / 28%) 43%, transparent 70%),
+    linear-gradient(0deg, rgb(8 13 21 / 52%), transparent 26%);
+}
+
+.hero-scroll,
+.gallery-link {
+  display: grid;
+  place-items: center;
+  width: 2.875rem;
+  height: 2.875rem;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 50%;
+  color: var(--accent);
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.hero-scroll {
+  margin-top: clamp(1.5rem, 3vw, 2.75rem);
+}
+
+.hero-scroll:hover,
+.gallery-link:hover {
+  border-color: var(--accent);
+  background: rgb(230 199 155 / 12%);
+}
+
+.hero-scroll span {
+  position: relative;
+  width: 1px;
+  height: 0.9375rem;
+  background: currentColor;
+}
+
+.hero-scroll span::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+  content: "";
+  transform: translateX(-50%) rotate(45deg);
+  transform-origin: 75% 75%;
+}
+
+.key-background {
+  background-image: url("../image/picture/jeremy-perkins-uhjiu8FjnsQ-unsplash.webp");
+}
