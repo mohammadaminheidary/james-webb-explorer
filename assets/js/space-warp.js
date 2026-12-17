@@ -1,4 +1,4 @@
-(() => {
+export function initSpaceWarp(motionPreference) {
   const canvas = document.querySelector('#key-space-warp');
   const context = canvas?.getContext('2d', { alpha: false });
   if (!context) return;
@@ -7,7 +7,6 @@
   const far = 1;
   const edgeMargin = 16;
   const stars = [];
-  const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
   const touchInput = matchMedia('(hover: none) and (pointer: coarse)');
   const limitedCores = navigator.hardwareConcurrency > 0 && navigator.hardwareConcurrency <= 4;
   let reducedMotion = motionPreference.matches;
@@ -139,4 +138,4 @@
     syncAnimation();
     if (reducedMotion && halfWidth && halfHeight) draw(0);
   });
-})();
+}

@@ -1,13 +1,12 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth data-[gallery-open]:overflow-hidden">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="assets/js/page-loader.js"></script>
+    <script src="assets/js/intro-bootstrap.js"></script>
     <link rel="stylesheet" href="assets/css/index.css" />
     <link rel="stylesheet" href="assets/css/page-loader.css" />
-    <script src="assets/js/navigation.js" defer></script>
-    <script src="assets/js/space-warp.js" defer></script>
+    <script type="module" src="assets/js/main.js"></script>
     <title>james webb explorer</title>
   </head>
   <body>
@@ -109,42 +108,44 @@
       </div>
     </div>
     <header class="site-header fixed" data-webb-content>
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-0.5 origin-left scale-x-(--scroll-progress) bg-(--accent)" data-scroll-progress aria-hidden="true"></div>
       <nav class="site-nav" aria-label="Main navigation">
-        <a class="site-mark" href="#" aria-label="James Webb Explorer home">
-          <img src="assets/images/logo/james-webb.webp" alt="" width="40" height="40" />
-        </a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-links">
           <span aria-hidden="true"></span>
         </button>
         <div class="site-links" id="site-links">
-          <a href="#">Home</a>
-          <a href="#about">About</a>
-          <a href="#key">KeyFacts</a>
-          <a href="#components">Components</a>
-          <a href="#gallery">Gallery</a>
+          <a href="#"><span>Home</span></a>
+          <a href="#about"><span>About</span></a>
+          <a href="#key"><span>KeyFacts</span></a>
+          <a href="#components"><span>Components</span></a>
+          <a href="#gallery"><span>Gallery</span></a>
         </div>
+        <a class="site-mark" href="#" aria-label="James Webb Explorer home">
+          <img src="assets/images/logo/james-webb.webp" alt="" width="40" height="40" />
+        </a>
       </nav>
     </header>
     <main data-webb-content>
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero group/hero" aria-labelledby="hero-title" data-nav-section="#">
         <div class="hero-copy">
-          <h1 id="hero-title">james webb <span>space Telescope</span></h1>
-          <p>
+          <h1 id="hero-title"><span class="hero-title-line" data-hero-reveal="title">james webb</span> <span data-hero-reveal="subtitle">space Telescope</span></h1>
+          <p data-hero-reveal="description">
             Webb is the premier observatory of the next decade,
             serving thousands of astronomers worldwide. It studies
             every phase in the history of our Universe.
           </p>
-          <a class="hero-scroll" href="#about" aria-label="About">
-            <span aria-hidden="true"></span>
+          <a class="hero-scroll" href="#about" aria-label="About" data-hero-reveal="arrow">
+            <span class="motion-safe:animate-[hero-arrow_2.4s_ease-in-out_infinite_paused] motion-safe:group-data-[visible]/hero:[animation-play-state:running]" aria-hidden="true"></span>
           </a>
         </div>
-        <div class="hero-art">
+        <div class="hero-art" data-hero-reveal="image">
           <img
             src="assets/images/picture/ChatGPT Image Aug 5, 2026, 09_41_18 PM.webp"
             alt="james-webb-image"
             width="1717"
             height="916"
             fetchpriority="high"
+            class="motion-safe:translate-y-(--hero-offset)"
           />
         </div>
       </section>
@@ -152,6 +153,7 @@
         <div class="section-shell about-grid text-white">
           <div
             class="about-intro rounded-[5px] bg-white/5 border border-white/10 leading-relaxed transition-colors duration-300 hover:border-white/60"
+            data-reveal
           >
             <p class="selection:bg-white selection:text-black">
               Webb studies every phase in the history of our Universe, ranging
@@ -164,6 +166,7 @@
           </div>
           <div
             class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
+            data-reveal data-reveal-group="mission"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Mission Type
@@ -174,6 +177,7 @@
           </div>
           <div
             class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
+            data-reveal data-reveal-group="mission"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Arrival at L2
@@ -184,6 +188,7 @@
           </div>
           <div
             class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
+            data-reveal data-reveal-group="mission"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Launch
@@ -194,6 +199,7 @@
           </div>
           <div
             class="about-stat rounded-[5px] bg-white/5 border border-white/10 flex flex-col justify-center transition-colors duration-300 hover:border-white/60"
+            data-reveal data-reveal-group="mission"
           >
             <span class="text-sm tracking-[0.18rem] text-gray-400 select-none">
               Partners
@@ -204,20 +210,22 @@
           </div>
         </div>
       </section>
-      <section class="section-shell overview selection:bg-white selection:text-black">
-        <div class="section-divider" aria-hidden="true"></div>
+      <section class="section-shell overview selection:bg-white selection:text-black" data-nav-section="#about">
+        <div class="section-divider" aria-hidden="true" data-reveal="divider"></div>
         <div class="overview-grid">
-          <div>
+          <div class="overflow-hidden rounded-[5px]" data-reveal="mask">
             <img
               src="assets/images/picture/photo_a.webp"
               alt=""
               width="1920"
               height="1440"
-              class="overview-image rounded-[5px]"
+              class="overview-image rounded-[5px] motion-safe:scale-(--overview-scale)"
+              loading="lazy"
+              decoding="async"
             />
           </div>
           <div class="overview-copy text-white">
-            <p class="leading-loose">
+            <p class="leading-loose" data-reveal="side" data-reveal-group="overview">
               The James Webb Space Telescope is the next chapter in spaced-based
               telescope astronomy. The Webb mission builds on the legacy of the
               Hubble Space Telescope’s powerful imaging capability and the
@@ -230,11 +238,12 @@
             <div>
               <h2
                 class="pb-[1rem] font-bold text-[1.8rem] text-gray-400 tracking-[0.2rem]"
+                data-reveal="side" data-reveal-group="overview"
               >
                 The Largest Telescope Ever Sent into Space
               </h2>
 
-              <p class="text-white leading-loose">
+              <p class="text-white leading-loose" data-reveal="side" data-reveal-group="overview">
                 Webb’s innovative design tackles the two main challenges for an
                 infrared telescope: It has to have a large mirror to capture
                 enough light and it has to be kept cold (new tab) to prevent
@@ -318,7 +327,7 @@
         <div
           class="section-shell components-content text-white">
           <div>
-            <h2 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">Major Components</h2>
+            <h2 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]" data-reveal="fade">Major Components</h2>
             <p class="leading-loose">
               The Observatory is the space-based portion of the James Webb Space
               Telescope system. It is comprised of the Optical Telescope Element
@@ -327,16 +336,34 @@
               and Sunshield.
             </p>
           </div>
-          <div>
-            <img
-              src="assets/images/picture/webb-observatory-components-jpeg.webp"
-              alt=""
-              width="1200"
-              height="472"
-              class="rounded-[5px]"
-            />
+          <div class="relative group/components" data-components-figure>
+            <div class="relative" data-reveal="diagram">
+              <img
+                src="assets/images/picture/webb-observatory-components-jpeg.webp"
+                alt="Front and rear views of Webb showing its four major components"
+                width="1200"
+                height="472"
+                class="rounded-[5px]"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="pointer-events-none absolute inset-0 overflow-hidden rounded-[5px]" aria-hidden="true" data-component-highlight></div>
+              <div class="component-connector pointer-events-none absolute" aria-hidden="true"></div>
+              <div class="pointer-events-none absolute inset-0" data-component-hotspots hidden>
+                <button type="button" class="component-hotspot" data-component="ote" style="--x: 75%; --y: 31%; --reveal-delay: 480ms" aria-label="Optical Telescope Element — OTE" aria-pressed="false" aria-controls="component-detail">1</button>
+                <button type="button" class="component-hotspot" data-component="isim" style="--x: 22%; --y: 47%; --reveal-delay: 565ms" aria-label="Integrated Science Instrument Module — ISIM" aria-pressed="false" aria-controls="component-detail">2</button>
+                <button type="button" class="component-hotspot" data-component="sunshield" style="--x: 64%; --y: 64%; --reveal-delay: 650ms" aria-label="Sunshield" aria-pressed="false" aria-controls="component-detail">3</button>
+                <button type="button" class="component-hotspot" data-component="bus" style="--x: 80%; --y: 85%; --reveal-delay: 735ms" aria-label="Spacecraft Bus" aria-pressed="false" aria-controls="component-detail">4</button>
+              </div>
+            </div>
+            <div id="component-detail" class="component-detail absolute inset-x-0 z-2 mx-auto grid max-w-xl grid-cols-[1fr_auto] gap-x-2 gap-y-2 rounded-lg border border-(--accent)/35 bg-[#080a0e]/98 px-4 py-3 shadow-xl backdrop-blur-sm" role="region" aria-labelledby="component-detail-title" inert>
+              <h3 class="self-center font-semibold text-(--accent)" id="component-detail-title"></h3>
+              <button type="button" class="popup-close" aria-label="Close component details"><span class="popup-close-icon" aria-hidden="true"></span></button>
+              <p class="col-span-2 max-h-[min(42dvh,16rem)] overflow-y-auto overscroll-contain pr-1 text-sm leading-relaxed" data-component-copy tabindex="0" aria-labelledby="component-detail-title"></p>
+            </div>
+            <span class="sr-only" role="status" data-component-status></span>
           </div>
-          <div>
+          <div id="component-ote" data-reveal>
             <h3 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">Optical Telescope Element OTE</h3>
             <p class="leading-loose">
               The OTE is the eye of the Observatory that includes the mirrors
@@ -345,7 +372,7 @@
               provides it to the science instruments located in the ISIM.
             </p>
           </div>
-          <div>
+          <div id="component-isim" data-reveal>
             <h3 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">ISIM and Instruments</h3>
             <p class="leading-loose">
               The Integrated Science Instrument Module ISIM contains Webb’s
@@ -353,7 +380,7 @@
               numerous subsystems into one payload.
             </p>
           </div>
-          <div>
+          <div id="component-sunshield" data-reveal>
             <h3 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">Sunshield</h3>
             <p class="leading-loose">
               The sunshield separates the observatory into a warm sun-facing
@@ -365,7 +392,7 @@
               referred to as the Spacecraft Element (SCE).
             </p>
           </div>
-          <div>
+          <div id="component-bus" data-reveal>
             <h3 class="tracking-[0.2rem] text-[1.4rem] text-gray-400 pb-[1rem]">Spacecraft Bus</h3>
             <p class="leading-loose">
               The spacecraft bus provides the support functions for the
@@ -388,27 +415,36 @@
           </a>
         </div>
         <div class="gallery-grid">
-          <div class="gallery-featured">
-            <img src="assets/images/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp" alt="" />
-          </div>
-          <div class="gallery-wide">
-            <img src="assets/images/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp" alt="" />
-          </div>
-          <div>
-            <img src="assets/images/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp" alt="" />
-          </div>
-          <div>
-            <img src="assets/images/picture/54213487373_da73740475_c.webp" alt="" />
-          </div>
-          <div>
-            <img src="assets/images/picture/53515228026_284bc23683_z.webp" alt="" />
-          </div>
-          <div>
-            <img src="assets/images/picture/spacex-tKs_2sB55oqAg-unsplash.webp" alt="" />
-          </div>
+          <a class="gallery-tile gallery-featured" href="assets/images/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp" data-reveal="gallery" data-reveal-group="gallery">
+            <img src="assets/images/picture/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.webp" width="1881" height="1920" loading="lazy" decoding="async" alt="A deep field crowded with distant galaxies and bright stars" />
+          </a>
+          <a class="gallery-tile gallery-wide" href="assets/images/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp" data-reveal="gallery" data-reveal-group="gallery">
+            <img src="assets/images/picture/webb-flickr-52259221868-30e1c78f0c-4k-jpg.webp" width="1920" height="1112" loading="lazy" decoding="async" alt="A golden ridge of dust and gas below a blue star field" />
+          </a>
+          <a class="gallery-tile" href="assets/images/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp" data-reveal="gallery" data-reveal-group="gallery">
+            <img src="assets/images/picture/STScI-01KVT7DD8N4T05XGZCT15QZEZ9.webp" width="300" height="300" loading="lazy" decoding="async" alt="An edge-on galaxy with a bright orange dust lane" />
+          </a>
+          <a class="gallery-tile" href="assets/images/picture/54213487373_da73740475_c.webp" data-reveal="gallery" data-reveal-group="gallery">
+            <img src="assets/images/picture/54213487373_da73740475_c.webp" width="799" height="693" loading="lazy" decoding="async" alt="Wisps of multicolored gas against a field of stars" />
+          </a>
+          <a class="gallery-tile" href="assets/images/picture/53515228026_284bc23683_z.webp" data-reveal="gallery" data-reveal-group="gallery">
+            <img src="assets/images/picture/53515228026_284bc23683_z.webp" width="393" height="640" loading="lazy" decoding="async" alt="A spiral galaxy with a luminous core and red dust filaments" />
+          </a>
+          <a class="gallery-tile" href="assets/images/picture/spacex-tKs_2sB55oqAg-unsplash.webp" data-reveal="gallery" data-reveal-group="gallery">
+            <img src="assets/images/picture/spacex-tKs_2sB55oqAg-unsplash.webp" width="500" height="468" loading="lazy" decoding="async" alt="Towering pillars of gas and dust surrounded by stars" />
+          </a>
         </div>
       </section>
     </main>
+    <dialog id="gallery-lightbox" class="gallery-dialog fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden bg-black/85 p-0 text-white backdrop-blur-sm" aria-label="Gallery image viewer">
+      <div class="gallery-viewer grid h-full min-h-0 grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)_auto] gap-2 p-[clamp(0.5rem,2.5vw,2rem)]">
+        <button type="button" class="popup-close col-start-3 row-start-1 justify-self-end" aria-label="Close gallery" data-gallery-close autofocus><span class="popup-close-icon" aria-hidden="true"></span></button>
+        <div class="col-span-3 row-start-2 flex min-h-0 touch-pinch-zoom items-center justify-center [&>img]:h-auto [&>img]:max-h-full [&>img]:w-auto [&>img]:max-w-full [&>img]:select-none [&>img]:object-contain" data-gallery-stage></div>
+        <button type="button" class="gallery-control col-start-1 row-start-3 justify-self-end" aria-label="Previous image" data-gallery-step="-1">‹</button>
+        <p class="col-start-2 row-start-3 self-center px-2 text-sm tabular-nums" role="status" aria-atomic="true" data-gallery-count></p>
+        <button type="button" class="gallery-control col-start-3 row-start-3 justify-self-start" aria-label="Next image" data-gallery-step="1">›</button>
+      </div>
+    </dialog>
     <footer></footer>
   </body>
 </html>

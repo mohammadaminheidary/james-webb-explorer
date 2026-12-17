@@ -109,6 +109,16 @@ html[data-webb-intro="playing"] .webb-loader {
   animation: webb-loader-exit var(--webb-exit) ease-in-out var(--webb-hold) both;
 }
 
+/* Keep font swaps under the opaque splash out of the visible page layout. */
+html[data-webb-intro="playing"] [data-webb-content] {
+  animation: webb-content-handoff 0s linear var(--webb-hold) both;
+}
+
+@keyframes webb-content-handoff {
+  from { visibility: hidden; }
+  to { visibility: visible; }
+}
+
 @keyframes webb-loader-exit {
   from { opacity: 1; }
   to { opacity: 0; }
@@ -127,14 +137,6 @@ html[data-webb-intro="playing"] .webb-loader {
     animation: webb-fade-in 340ms ease-out 920ms both;
   }
 
-  html[data-webb-intro="playing"] .hero-art {
-    animation: webb-fade-in 340ms ease-out var(--webb-hold) both;
-  }
-
-  html[data-webb-intro="playing"] .hero-copy {
-    animation: webb-copy-in 360ms var(--webb-ease) calc(var(--webb-hold) + 60ms) both;
-  }
-
   @keyframes webb-segment-in {
     from { opacity: 0; transform: scale(0.68); }
     to { opacity: 1; transform: scale(1); }
@@ -149,11 +151,6 @@ html[data-webb-intro="playing"] .webb-loader {
   @keyframes webb-fade-in {
     from { opacity: 0; }
     to { opacity: 1; }
-  }
-
-  @keyframes webb-copy-in {
-    from { opacity: 0; transform: translateY(0.5rem); }
-    to { opacity: 1; transform: translateY(0); }
   }
 }
 
